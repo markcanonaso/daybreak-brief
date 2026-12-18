@@ -1,0 +1,8 @@
+{
+  "name":"daybreak-brief",
+  "version":"1.0.0",
+  "private":true,
+  "description":"Offline, evidence-linked news brief for Teratai Digital Bank",
+  "scripts":{"build":"node build.mjs","test":"node --test tests/*.test.cjs"},
+  "engines":{"node":">=18"}
+}
