@@ -15,7 +15,10 @@ Use the included edition as-is for the assessment. The CSV is the source of trut
 
 ## A quick walkthrough
 
-- Open **Brief**. Seven reports describe concerns about account balances. Review sources to compare Watchdog MY (#18) with the bank's statement in Bahasa Malaysia (#57). The highlighted sentence is a relevance cue. Check the attribution before making a claim.
+- Open **Morning brief**. Seven reports describe concerns about account balances. Review sources to compare Watchdog MY (#18) with the bank's statement in Bahasa Malaysia (#57). The highlighted sentence is a relevance cue. Check the attribution before making a claim.
+- Open **Outage timeline** on the Kuala Lumpur illustration. Expand any of the nine reports to see its original text. The timestamps mark publication, not the time an incident occurred.
+- Swipe across the headline strip, use its arrows or press the left and right keys while it has focus. Open any headline to inspect the sources. The six headlines come from this edition. The lead stays in place.
+- Use the pause button to stop the illustrations and automatic rotation. Daybreak starts paused if your device requests reduced motion. The strip also waits while you read a source or focus a headline.
 - Open **Briefing notes** for the question to ask at 11 am and the announcement (#55).
 - Open the disputed job cuts update. Compare the anonymously sourced claim (#9) with the spokesperson’s denial (#16). Bookmark the update and visit **Saved**.
 - In **Articles**, filter by language or coverage, search a source or enter an exact number such as `#15`. Originals remain available even when excluded from the brief. Filters and search combine. Bookmarks live on this device and can be removed by tapping again.
