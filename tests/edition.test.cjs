@@ -62,3 +62,16 @@ test('Standalone file contains no network-dependent scripts or styles',()=>{
   assert(!/@@\w+@@|<script[^>]+src=|@import|<link rel="stylesheet"/.test(page));
   assert.match(page,/connect-src 'none'/);
 });
+test('Bundles the Figtree variable font for every weight with no network request',()=>{
+  const css=page.match(/<style>([\s\S]*?)<\/style>/)[1];
+  assert.match(page,/font-src data:;/);
+  assert.equal((css.match(/@font-face\s*\{/g)||[]).length,1);
+  assert.match(css,/font-family:"Figtree";/);
+  assert.match(css,/font-weight:300 900;/);
+  assert.match(css,/--font:"Figtree",sans-serif;/);
+  assert(!/Georgia|Times New Roman|Segoe UI|BlinkMacSystemFont|Arial|var\(--serif\)/.test(css));
+  const font=Buffer.from(css.match(/data:font\/ttf;base64,([A-Za-z0-9+/=]+)/)[1],'base64');
+  assert.equal(font.readUInt32BE(0),0x00010000);
+  assert(font.includes(Buffer.from('Figtree','utf16le').swap16()));
+  assert(font.includes(Buffer.from('fvar')));
+});

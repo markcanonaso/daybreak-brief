@@ -2,7 +2,9 @@
 
 A five-minute, mobile-first morning brief for Aisyah, who manages communications for Teratai Digital Bank. This private assessment edition covers 22–24 November 2026. All times are Malaysia time. The bank, outlets and events are fictional.
 
-**Private assessment material.** Keep the repository private. Limit access to authorised reviewers. No analytics, external fonts, tracking, remote model requests or sending tools.
+**Private assessment material.** Keep the repository private. Limit access to authorised reviewers. No analytics, remote font requests, tracking, remote model requests or sending tools.
+
+The entire interface uses Figtree. The unmodified variable font and its SIL Open Font License are embedded in `src/figtree.css` and travel with the offline HTML.
 
 ## Run locally
 

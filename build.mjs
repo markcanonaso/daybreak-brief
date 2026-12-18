@@ -26,7 +26,7 @@ function parseCSV(text) {
 const data=parseCSV(read('articles.csv'));
 assert.equal(data.length,60);assert.equal(new Set(data.map(a=>a.id)).size,60);
 const content = {
-  style:read('src/style.css'), artwork:read('src/skyline.svg'),
+  style:read('src/figtree.css')+'\n'+read('src/style.css'), artwork:read('src/skyline.svg'),
   articles:JSON.stringify(data).replaceAll('<','\\u003c'),
   model:read('src/analysis.js'), ui:read('src/interface.js')
 };
